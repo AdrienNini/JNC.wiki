@@ -1,13 +1,10 @@
 # Composition du groupe
 
-***
-
 * Xavier De Beck ([zarrlock](https://github.com/zarrlock))
 * Adrien Nini Pereira ([AdrienNini](https://github.com/AdrienNini))
 
 # Cahier des charges
 
-***
 
 ## But du projet
 L’application permettra de générer un tableau d’adressage  IP sur base d’une adresse IP et un masque fourni par un FAI. Une requête sera envoyée à un FAI (logiciel de simulation) qui attribuera une adresse disponible sur base sur la taille du réseau de l’entreprise. 
