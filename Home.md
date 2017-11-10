@@ -10,3 +10,6 @@
 L’application permettra de générer un tableau d’adressage  IP sur base d’une adresse IP et un masque fourni par un FAI. Une requête sera envoyée à un FAI (logiciel de simulation) qui attribuera une adresse disponible sur base sur la taille du réseau de l’entreprise. 
 
 Le client pourra générer une configuration de sous-réseaux via une interface graphique ou une interface console. Il pourra alors exporter le tableau d’adressage à un format CSV et donc l’importer dans n’importe quel autre logiciel supportant le format (Excel, LibreOffice, …).  
+
+## Diagramme uml
+[Graphique uml](https://github.com/AdrienNini/JNC/wiki/UML-Diagram)
