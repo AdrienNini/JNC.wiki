@@ -2,4 +2,4 @@
 
 **Etat actuel : **
 
-![UML diagram](JNC/uml/Main.png)
+![UML diagram](https://github.com/AdrienNini/JNC/blob/master/uml/Main.png)
