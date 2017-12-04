@@ -12,4 +12,5 @@ L’application permettra de générer un tableau d’adressage  IP sur base d�
 Le client pourra générer une configuration de sous-réseaux via une interface graphique ou une interface console. Il pourra alors exporter le tableau d’adressage à un format CSV et donc l’importer dans n’importe quel autre logiciel supportant le format (Excel, LibreOffice, …).  
 
 ## Diagramme uml
+![iml diagram](https://github.com/AdrienNini/JNC/blob/master/uml/Main.png)
 [Graphique uml](https://github.com/AdrienNini/JNC/wiki/UML-Diagram)
