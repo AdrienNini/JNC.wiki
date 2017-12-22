@@ -27,7 +27,7 @@ Le client pourra générer une configuration de sous-réseaux via une interface 
 
 ## Installation
 
-Rendez-vous sur [la page des realeses](https://github.com/AdrienNini/JNC/releases), sélectionnez la plus récente et télécharger tout les fichers .Jar (ISP.jar & JNC.jar).
+Rendez-vous sur [la page des releases](https://github.com/AdrienNini/JNC/releases), sélectionnez la plus récente et télécharger tout les fichers .Jar (ISP.jar & JNC.jar).
 
 ## Utilisation
 
