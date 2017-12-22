@@ -32,4 +32,4 @@ Rendez-vous sur [la page des releases](https://github.com/AdrienNini/JNC/release
 ## Utilisation
 
 Commencez par démarrer le serveur ISP en tapant la commande suivante dans le dossier où se trouve le fichier .jar: `java -jar ISP.jar`
-Ensuite démarrez le client en tapant la commande `java -jar JNC.jar` ou en double-clickant sur l'icone.
+Ensuite démarrez le client en tapant la commande `java -jar JNC.jar` ou en double-clickant sur l'icône.
